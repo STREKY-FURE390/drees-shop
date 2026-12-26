@@ -1,0 +1,6 @@
+{
+  "name": "Maison Verrel — The Rail",
+  "description": "A serene, one-screen luxury fashion storefront hero featuring an interactive curved brass clothing rail, physics-driven swinging garments, quick-view, and slide-out cart drawer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
